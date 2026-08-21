@@ -2,7 +2,8 @@
 
 Public site for **DOT. Contemporary** — a Bratislava gallery of contemporary art (Jurkovičova tepláreň, Bottova 1). One brand for **sales**, **corporate rental**, and **exhibitions**.
 
-Live: [https://sokar1984.github.io/dot-contemporary/](https://sokar1984.github.io/dot-contemporary/)
+- Live: [https://sokar1984.github.io/dot-contemporary/](https://sokar1984.github.io/dot-contemporary/)
+- Source: [https://github.com/Sokar1984/dot-contemporary](https://github.com/Sokar1984/dot-contemporary)
 
 Slovak / English. Catalogue uses real public Artbase titles, artists, sizes and prices. Images on this preview are generated stand-ins, not photographs of the canvases. Enquiries and orders are simulated in the browser.
 
@@ -24,10 +25,10 @@ Slovak / English. Catalogue uses real public Artbase titles, artists, sizes and 
 
 ## Deploy
 
-GitHub Pages (static). Pushes to `main` rebuild and publish via Actions.
+The live site is published as a folder on the GitHub user page (`sokar1984.github.io/dot-contemporary`). Pushes to this repo run a static build check.
 
 ```bash
 npm install
 npm run dev          # local preview
-npm run build:pages  # static export for Pages
+npm run build:pages  # static export
 ```
