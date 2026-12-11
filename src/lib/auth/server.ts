@@ -200,6 +200,12 @@ export const auth = betterAuth({
     },
   },
 
+  // Rate limiting (SOK-850): count in the database instead of better-auth's
+  // default in-memory store, so the limit is shared across server instances and
+  // survives restarts/cold starts. Needs the "rateLimit" table from
+  // migrations/auth/0002_rate_limit.sql (copied up with the auth schema).
+  rateLimit: { storage: "database" },
+
   // Cache the session in the short-lived signed `session_data` cookie so reads
   // (incl. the client's `/get-session`) skip the DB — this shrinks the "loading"
   // window and reduces auth flicker. See the `auth` skill for the full
